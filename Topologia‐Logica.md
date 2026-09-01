@@ -17,4 +17,4 @@ El tráfico se segmenta en VLANs por función para aislar dominios de difusión 
 | 99 | Administración | 10.10.99.0/28 | Gestión out-of-band de switches y APs |
 
 ---
-[[Topologia-Fisica|◀ Topología física]] · [[Cableado-Estructurado|Siguiente: Cableado estructurado ▶]]
+[[◀ Topología física|Topologia-Fisica]] · [[Siguiente: Cableado estructurado ▶|Cableado-Estructurado]]
