@@ -17,4 +17,4 @@ Cubre el **backbone entre edificios** (120 m) y los enlaces verticales dentro de
 > Regla de diseño: **cobre para el último tramo** (usuario final, cámaras, APs) y **fibra para todo enlace troncal o entre edificios**, donde la distancia y la necesidad de inmunidad electromagnética lo justifican.
 
 ---
-[[◀ Topología lógica|Topologia-Logica]] · [[Siguiente: Alta disponibilidad ▶|Alta-Disponibilidad]]
+[[Topologia-Logica|◀ Topología lógica]] · [[Alta-Disponibilidad|Siguiente: Alta disponibilidad ▶]]
