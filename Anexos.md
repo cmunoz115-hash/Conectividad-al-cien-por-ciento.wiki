@@ -5,4 +5,4 @@ Este documento fue elaborado como propuesta de conectividad para un ejercicio ac
 *Wiki de infraestructura de red · Carlos Muñoz Ruiz · Fundación Universitaria del Área Andina · Ingeniería de Sistemas · 2026*
 
 ---
-[[Home|◀ Volver al inicio]]
+[[◀ Volver al inicio|Home]]
