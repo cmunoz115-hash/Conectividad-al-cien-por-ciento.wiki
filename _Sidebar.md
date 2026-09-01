@@ -1,20 +1,20 @@
 **Red Cobre-Fibra**
 
 **Panorama**
-- [[Resumen del proyecto|Home]]
+- [[Home|Resumen del proyecto]]
 
 **Diseño de red**
-- [[Topología física|Topologia-Fisica]]
-- [[Topología lógica|Topologia-Logica]]
-- [[Cableado estructurado|Cableado-Estructurado]]
-- [[Alta disponibilidad|Alta-Disponibilidad]]
+- [[Topologia-Fisica|Topología física]]
+- [[Topologia-Logica|Topología lógica]]
+- [[Cableado-Estructurado|Cableado estructurado]]
+- [[Alta-Disponibilidad|Alta disponibilidad]]
 
 **Servicios**
 - [[Videovigilancia|Videovigilancia]]
-- [[Conectividad a Internet|Conectividad-Internet]]
-- [[Red inalámbrica|Red-Inalambrica]]
+- [[Conectividad-Internet|Conectividad a Internet]]
+- [[Red-Inalambrica|Red inalámbrica]]
 
 **Implementación**
-- [[Costos estimados|Costos-Estimados]]
+- [[Costos-Estimados|Costos estimados]]
 - [[Requerimientos|Requerimientos]]
 - [[Anexos|Anexos]]
