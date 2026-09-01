@@ -7,4 +7,4 @@ Las 30 cámaras IP (4 MP, visión nocturna IR, carcasa IP66/IK10) se distribuyen
 - Alimentación de cámaras críticas respaldada por UPS del cuarto técnico correspondiente.
 
 ---
-[[◀ Alta disponibilidad|Alta-Disponibilidad]] · [[Siguiente: Conectividad a Internet ▶|Conectividad-Internet]]
+[[Alta-Disponibilidad|◀ Alta disponibilidad]] · [[Conectividad-Internet|Siguiente: Conectividad a Internet ▶]]
