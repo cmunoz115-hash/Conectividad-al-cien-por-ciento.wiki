@@ -1,1 +1,3 @@
-<img width="1824" height="768" alt="diagrama-topologia-logica" src="https://github.com/user-attachments/assets/ac9a0a18-1cce-45b9-bfd5-f2d1c01f4cff" />
+
+
+<img width="1824" height="768" alt="diagrama-topologia-logica" src="https://github.com/user-attachments/assets/03d2b12f-75f1-4693-971f-c4e3b18e77c1" />
