@@ -29,4 +29,4 @@
 - Revisión periódica de enlaces, temperatura de racks y UPS.
 
 ---
-[[◀ Cableado estructurado|Cableado-Estructurado]] · [[Siguiente: Videovigilancia ▶|Videovigilancia]]
+[[Cableado-Estructurado|◀ Cableado estructurado]] · [[Videovigilancia|Siguiente: Videovigilancia ▶]]
