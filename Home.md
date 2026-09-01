@@ -25,13 +25,13 @@ El diseño conecta dos edificios —**Edificio A** (sede principal, 200 puntos d
 
 ### Índice de la wiki
 
-- [[Topologia-Fisica|Topología física]]
-- [[Topologia-Logica|Topología lógica]]
-- [[Cableado-Estructurado|Cableado estructurado]]
-- [[Alta-Disponibilidad|Alta disponibilidad]]
-- [[Videovigilancia|Videovigilancia perimetral]]
-- [[Conectividad-Internet|Conectividad a Internet]]
-- [[Red-Inalambrica|Red inalámbrica]]
-- [[Costos-Estimados|Costos estimados]]
-- [[Requerimientos|Requerimientos del proyecto]]
+- [[Topología física|Topologia-Fisica]]
+- [[Topología lógica|Topologia-Logica]]
+- [[Cableado estructurado|Cableado-Estructurado]]
+- [[Alta disponibilidad|Alta-Disponibilidad]]
+- [[Videovigilancia perimetral|Videovigilancia]]
+- [[Conectividad a Internet|Conectividad-Internet]]
+- [[Red inalámbrica|Red-Inalambrica]]
+- [[Costos estimados|Costos-Estimados]]
+- [[Requerimientos del proyecto|Requerimientos]]
 - [[Anexos|Anexos]]
