@@ -49,4 +49,4 @@
 *≈ USD 100.000 – 110.000 a una tasa de referencia de ~4.000–4.300 COP/USD. Cifras indicativas; no reemplazan cotizaciones formales.*
 
 ---
-[[◀ Red inalámbrica|Red-Inalambrica]] · [[Siguiente: Requerimientos ▶|Requerimientos]]
+[[Red-Inalambrica|◀ Red inalámbrica]] · [[Requerimientos|Siguiente: Requerimientos ▶]]
