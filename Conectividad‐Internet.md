@@ -11,4 +11,4 @@ Todo el tráfico hacia y desde Internet pasa por el **servidor interno en clúst
 El clúster opera en modo activo-pasivo: si el nodo primario falla, el secundario asume el servicio sin intervención manual, y el enlace de respaldo a Internet se activa automáticamente si el ISP principal se cae.
 
 ---
-[[◀ Videovigilancia|Videovigilancia]] · [[Siguiente: Red inalámbrica ▶|Red-Inalambrica]]
+[[Videovigilancia|◀ Videovigilancia]] · [[Red-Inalambrica|Siguiente: Red inalámbrica ▶]]
