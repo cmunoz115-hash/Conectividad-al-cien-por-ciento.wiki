@@ -25,4 +25,4 @@
 - Mesa de soporte para mantenimiento y atención de incidentes.
 
 ---
-[[◀ Costos estimados|Costos-Estimados]] · [[Siguiente: Anexos ▶|Anexos]]
+[[Costos-Estimados|◀ Costos estimados]] · [[Anexos|Siguiente: Anexos ▶]]
