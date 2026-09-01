@@ -17,4 +17,4 @@ El **Edificio A** aloja el centro de datos principal (MDF): núcleo redundante, 
 | Puntos de acceso Wi-Fi 6 | 9 | 5 |
 
 ---
-[[◀ Volver al inicio|Home]] · [[Siguiente: Topología lógica ▶|Topologia-Logica]]
+[[Home|◀ Volver al inicio]] · [[Topologia-Logica|Siguiente: Topología lógica ▶]]
